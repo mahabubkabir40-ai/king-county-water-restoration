@@ -2,14 +2,72 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --surface-page: #f6f7f5;
+  --surface-elevated: #ffffff;
+  --surface-marine: #071a24;
+  --ink-primary: #0d1b22;
+  --ink-muted: #4a5c66;
+  --line-hairline: #dce2df;
+  --accent-signal: #d94e14;
+  --accent-signal-hover: #b83e0d;
+  --accent-tide: #0e6ba8;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
   }
 
   body {
-    @apply bg-slate-50 text-slate-900;
+    background-color: var(--surface-page);
+    color: var(--ink-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display), var(--font-body), system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural contour pattern for the marine hero canvas */
+.hero-marine-surface {
+  background-color: #071a24;
+  background-image:
+    radial-gradient(ellipse 80% 60% at 82% 8%, rgba(14, 107, 168, 0.24), transparent 68%),
+    radial-gradient(ellipse 55% 45% at 10% 100%, rgba(217, 78, 20, 0.1), transparent 65%),
+    linear-gradient(180deg, #071a24 0%, #0b222f 100%);
+}
+
+@keyframes heroRise {
+  from {
+    opacity: 0.92;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-rise {
+  animation: heroRise 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-rise {
+    animation: none;
   }
 }
 

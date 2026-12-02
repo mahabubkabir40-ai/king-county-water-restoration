@@ -29,24 +29,24 @@ export default function HomePage() {
       schemaType="WebSite"
       heroAside={<ZipCoverageChecker variant="dark" id="zip-checker" />}
       afterIntroSlot={
-        <div className="bg-white border-b border-slate-200">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-sm font-semibold text-navy-900">
-              <div className="flex items-center gap-2.5 rounded-xl bg-slate-50 border border-slate-200/80 px-4 py-3">
-                <Clock className="w-5 h-5 text-emergency-600 shrink-0" />
-                <span>24/7 Live Phone Connection</span>
+        <div className="bg-white border-b border-[#DCE2DF]">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#ECEFED] text-sm font-medium text-[#0D1B22]">
+              <div className="flex items-center gap-2.5 py-4 sm:px-5 first:sm:pl-0">
+                <Clock className="w-4 h-4 text-emergency-600 shrink-0" />
+                <span>24/7 live phone connection</span>
               </div>
-              <div className="flex items-center gap-2.5 rounded-xl bg-slate-50 border border-slate-200/80 px-4 py-3">
-                <Droplets className="w-5 h-5 text-sky-600 shrink-0" />
-                <span>100% Water &amp; Moisture Focused</span>
+              <div className="flex items-center gap-2.5 py-4 sm:px-5">
+                <Droplets className="w-4 h-4 text-[#0E6BA8] shrink-0" />
+                <span>100% water &amp; moisture focused</span>
               </div>
-              <div className="flex items-center gap-2.5 rounded-xl bg-slate-50 border border-slate-200/80 px-4 py-3">
-                <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0" />
-                <span>60+ King County ZIPs Covered</span>
+              <div className="flex items-center gap-2.5 py-4 sm:px-5">
+                <CheckCircle2 className="w-4 h-4 text-[#1E7A5F] shrink-0" />
+                <span className="tabular-nums">60+ King County ZIPs covered</span>
               </div>
-              <div className="flex items-center gap-2.5 rounded-xl bg-slate-50 border border-slate-200/80 px-4 py-3">
-                <ShieldCheck className="w-5 h-5 text-sky-700 shrink-0" />
-                <span>Free Referral • Zero Obligation</span>
+              <div className="flex items-center gap-2.5 py-4 sm:px-5 last:sm:pr-0">
+                <ShieldCheck className="w-4 h-4 text-[#0E6BA8] shrink-0" />
+                <span>Free referral, zero obligation</span>
               </div>
             </div>
           </div>

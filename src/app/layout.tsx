@@ -1,13 +1,22 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { StickyMobileCallBar } from "@/components/StickyMobileCallBar";
 import { SITE_CONFIG } from "@/lib/site-config";
 
-const inter = Inter({
+const dmSans = DM_Sans({
   subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-body",
+  display: "swap",
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+  variable: "--font-display",
   display: "swap",
 });
 
@@ -50,8 +59,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={inter.className}>
-      <body className="min-h-screen flex flex-col bg-slate-50 text-slate-900">
+    <html
+      lang="en"
+      className={`${dmSans.variable} ${plusJakarta.variable} font-sans`}
+    >
+      <body className="min-h-screen flex flex-col bg-[#F6F7F5] text-[#0D1B22]">
         <Header />
         <div className="flex-1">{children}</div>
         <Footer />

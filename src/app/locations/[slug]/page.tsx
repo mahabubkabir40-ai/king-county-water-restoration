@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { ArrowDownRight, MapPin, Phone } from "lucide-react";
+import { ArrowDownRight, Phone } from "lucide-react";
 import { PageContentRenderer } from "@/components/PageContentRenderer";
 import { getPageByFileName } from "@/lib/content";
 import { LOCATIONS, SITE_CONFIG } from "@/lib/site-config";
@@ -65,40 +65,29 @@ export default function LocationPage({
   const page = getPageByFileName(location.fileName);
 
   const heroAside = (
-    <div className="rounded-2xl bg-slate-900/90 border border-slate-700/80 p-6 shadow-2xl space-y-5">
+    <div className="rounded-xl bg-white/[0.05] border border-white/15 p-6 backdrop-blur-sm space-y-5">
       <div>
-        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-300 mb-2">
-          <MapPin className="w-4 h-4 text-sky-400 shrink-0" />
-          <span>{location.corridor}</span>
-        </div>
-        <h2 className="text-lg sm:text-xl font-bold text-white">
+        <h2 className="font-display text-xl font-bold tracking-[-0.02em] text-white">
           Covered ZIP Codes in {location.cityName}
         </h2>
-        <div className="mt-2.5 flex flex-wrap gap-2">
-          {location.zips.map((zip) => (
-            <span
-              key={zip}
-              className="inline-flex items-center rounded-lg bg-emerald-950/90 border border-emerald-500/40 px-2.5 py-1 text-xs font-bold text-emerald-200 font-mono"
-            >
-              WA {zip}
-            </span>
-          ))}
-        </div>
+        <p className="mt-1.5 text-sm text-[#B8C7CF] tabular-nums">
+          {location.corridor} &middot; WA {location.zips.join(", ")}
+        </p>
       </div>
 
-      <div className="border-t border-slate-800 pt-4">
-        <div className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2.5">
-          Jump to Local Services
+      <div className="border-t border-white/10 pt-4">
+        <div className="text-sm font-semibold text-[#B8C7CF] mb-2">
+          Jump to local services
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-1.5">
+        <div className="divide-y divide-white/10">
           {QUICK_JUMP_SERVICES.map((item) => (
             <a
               key={item.id}
               href={`#${item.id}`}
-              className="flex items-center justify-between rounded-lg bg-slate-800/70 hover:bg-slate-800 border border-slate-700/70 px-3 py-2 text-xs sm:text-sm font-medium text-slate-200 hover:text-white transition-colors"
+              className="flex items-center justify-between py-2.5 text-sm font-medium text-[#E5EDF1] hover:text-white transition-colors duration-150"
             >
               <span>{item.label}</span>
-              <ArrowDownRight className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+              <ArrowDownRight className="w-4 h-4 text-[#89B4CE] shrink-0" />
             </a>
           ))}
         </div>
@@ -106,7 +95,7 @@ export default function LocationPage({
 
       <a
         href={SITE_CONFIG.phoneHref}
-        className="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-emergency-600 hover:bg-emergency-700 text-white font-bold py-3.5 px-5 text-base shadow-lg shadow-emergency-600/25 transition-colors"
+        className="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-emergency-600 hover:bg-emergency-700 text-white font-semibold py-3.5 px-5 text-base tabular-nums transition-colors duration-200"
       >
         <Phone className="w-4 h-4 shrink-0" />
         <span>Call 24/7: {SITE_CONFIG.phoneDisplay}</span>
