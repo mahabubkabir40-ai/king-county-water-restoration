@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { LOCATIONS, SERVICES, SITE_CONFIG } from "@/lib/site-config";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-11-17T00:00:00Z");
+  const lastModified = new Date("2026-12-03T00:00:00Z");
 
   const coreRoutes: MetadataRoute.Sitemap = [
     {

@@ -7,9 +7,10 @@ export const SITE_CONFIG = {
   phoneE164: "+14256753040",
   /**
    * Controls whether `/locations/[slug]` routes are built and linked:
-   * 1 = Wave 1 launch (9 fast-rank foothill & valley cities; 19 total pages)
+   * 1 = Wave 1 launch (9 fast-rank foothill & valley cities)
+   * 2 = Wave 2 expansion (adds Eastside & North King County cities)
    */
-  LIVE_LOCATION_WAVE: 1 as const,
+  LIVE_LOCATION_WAVE: 2 as const,
   disclosureShort:
     "Free 24/7 referral service. We connect homeowners with independent local water damage restoration companies. We are not the contractor.",
   disclosureBadge: "24/7 Free Referral Line • King County, WA",
@@ -94,9 +95,12 @@ export interface LocationItem {
   fileName: string;
   cityName: string;
   displayName: string;
-  corridor: "Snoqualmie Valley & Foothills" | "Southeast King County";
+  corridor:
+    | "Snoqualmie Valley & Foothills"
+    | "Southeast King County"
+    | "Eastside & North King County";
   zips: string[];
-  wave: 1;
+  wave: 1 | 2;
 }
 
 export const LOCATIONS: LocationItem[] = [
@@ -189,6 +193,56 @@ export const LOCATIONS: LocationItem[] = [
     corridor: "Southeast King County",
     zips: ["98051", "98025"],
     wave: 1,
+  },
+  {
+    pageId: "P17",
+    slug: "issaquah-wa",
+    fileName: "P17-issaquah-wa.md",
+    cityName: "Issaquah",
+    displayName: "Issaquah, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98027", "98029", "98050"],
+    wave: 2,
+  },
+  {
+    pageId: "P18",
+    slug: "sammamish-wa",
+    fileName: "P18-sammamish-wa.md",
+    cityName: "Sammamish",
+    displayName: "Sammamish, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98074", "98075"],
+    wave: 2,
+  },
+  {
+    pageId: "P19",
+    slug: "woodinville-wa",
+    fileName: "P19-woodinville-wa.md",
+    cityName: "Woodinville",
+    displayName: "Woodinville & Cottage Lake, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98072", "98077"],
+    wave: 2,
+  },
+  {
+    pageId: "P20",
+    slug: "bothell-wa",
+    fileName: "P20-bothell-wa.md",
+    cityName: "Bothell",
+    displayName: "Bothell & Mill Creek, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98011", "98041", "98012", "98021", "98082"],
+    wave: 2,
+  },
+  {
+    pageId: "P21",
+    slug: "kenmore-wa",
+    fileName: "P21-kenmore-wa.md",
+    cityName: "Kenmore",
+    displayName: "Kenmore, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98028"],
+    wave: 2,
   },
 ];
 
@@ -598,6 +652,106 @@ export const PAGE_IMAGES: Record<
       alt: "Containment and Category 3 cleanup after a rural septic backup in Ravensdale or Hobart, WA",
       caption:
         "Saturated winter septic drainfields require safe containment, Category 3 extraction, and thorough disinfection.",
+    },
+  ],
+  P17: [
+    {
+      src: "/images/daylight-basement-drying.jpg",
+      alt: "Commercial air movers and dehumidifier drying a flooded daylight basement in Issaquah, WA 98027",
+      caption:
+        "Hillside lots in Issaquah Highlands, Talus, and Olde Town (98027, 98029) often channel storm runoff toward lower-level walls.",
+    },
+    {
+      src: "/images/lgr-dehumidifier-hardwood.jpg",
+      alt: "LGR dehumidifier and floor drying mats protecting hardwood floors in an Issaquah, WA home",
+      caption:
+        "Targeted floor drying helps save engineered and oak hardwood after appliance supply-line breaks in Issaquah homes.",
+    },
+    {
+      src: "/images/pnw-valley-rain-home.jpg",
+      alt: "Heavy Pacific Northwest winter rain over hillside homes in Issaquah, WA",
+      caption:
+        "Extended Issaquah Creek and Tiger Mountain rainfall makes prompt water extraction and drying essential.",
+    },
+  ],
+  P18: [
+    {
+      src: "/images/lgr-dehumidifier-hardwood.jpg",
+      alt: "Hardwood floor drying setup after an upstairs pipe or appliance leak in Sammamish, WA 98074",
+      caption:
+        "Fast moisture extraction and negative-pressure floor mats help protect hardwood floors in Sammamish (98074, 98075).",
+    },
+    {
+      src: "/images/thermal-moisture-meter.jpg",
+      alt: "Thermal camera and moisture meter inspecting drywall after a leak in Sammamish, WA",
+      caption:
+        "Thermal imaging locates hidden water behind finished walls and ceilings after upper-floor laundry or bathroom leaks.",
+    },
+    {
+      src: "/images/crawlspace-submersible-pump.jpg",
+      alt: "Submersible pumping in a damp plateau crawl space in Sammamish, WA",
+      caption:
+        "Plateau clay soil holds winter rain around foundations, making crawl space drainage and pumping critical.",
+    },
+  ],
+  P19: [
+    {
+      src: "/images/foothill-wooded-home-storm.jpg",
+      alt: "Wooded residential property in Woodinville and Cottage Lake, WA during winter rain",
+      caption:
+        "Wooded lots in Hollywood Hill and Cottage Lake (98072, 98077) face winter runoff, sump failures, and windstorm outages.",
+    },
+    {
+      src: "/images/crawlspace-submersible-pump.jpg",
+      alt: "Pumping standing groundwater out of a crawl space in Woodinville, WA 98072",
+      caption:
+        "Removing standing water and soaked insulation from crawl spaces protects floor joists from prolonged dampness.",
+    },
+    {
+      src: "/images/sewage-containment-ppe.jpg",
+      alt: "Category 3 containment and disinfection for a septic backup in Woodinville or Cottage Lake, WA",
+      caption:
+        "Saturated winter drainfields require professional Category 3 extraction, containment, and antimicrobial disinfection.",
+    },
+  ],
+  P20: [
+    {
+      src: "/images/water-extraction-wand.jpg",
+      alt: "Emergency water extraction crew removing standing water in a Bothell, WA 98011 residence",
+      caption:
+        "Rapid extraction stops standing water from wicking into drywall and subfloors across Bothell and Mill Creek.",
+    },
+    {
+      src: "/images/daylight-basement-drying.jpg",
+      alt: "Structural drying equipment running in a lower-level room in Bothell, WA",
+      caption:
+        "Commercial air movers and LGR dehumidifiers pull moisture out of lower-level framing after heavy Sammamish River rain.",
+    },
+    {
+      src: "/images/burst-frozen-pipe-leak.jpg",
+      alt: "Burst copper pipe water damage repair assessment in Bothell, WA",
+      caption:
+        "Cold snaps and aging supply lines can release gallons per minute inside garages, walls, and utility rooms.",
+    },
+  ],
+  P21: [
+    {
+      src: "/images/daylight-basement-drying.jpg",
+      alt: "Drying a flooded daylight basement near Lake Washington in Kenmore, WA 98028",
+      caption:
+        "Sloped lots and high water tables near Lake Washington make daylight basement and crawl space drying common in Kenmore (98028).",
+    },
+    {
+      src: "/images/crawlspace-submersible-pump.jpg",
+      alt: "Submersible pump clearing crawl space groundwater in Kenmore, WA 98028",
+      caption:
+        "Pumping out crawl space groundwater promptly helps prevent musty odors and mold growth under living areas.",
+    },
+    {
+      src: "/images/thermal-moisture-meter.jpg",
+      alt: "Moisture inspection verifying dry walls in a Kenmore, WA home",
+      caption:
+        "Daily moisture meter readings confirm framing and subfloors return to safe dry standards before repairs.",
     },
   ],
   P28: [
