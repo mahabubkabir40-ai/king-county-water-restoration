@@ -5,7 +5,7 @@ title: "About King County Water Restoration | How Our Referral Works"
 meta: "Learn how King County Water Restoration connects homeowners across 20+ King County, WA suburbs with independent local water damage restoration companies 24/7."
 h1: "About King County Water Restoration"
 primary_keyword: "water damage restoration referral king county wa"
-cta: "CTA: 'Need water damage help right now? Call 24/7: (425) 845-0327' | Schema: AboutPage, Organization, BreadcrumbList"
+cta: "CTA: 'Need water damage help right now? Call 24/7: (425) 675-3040' | Schema: AboutPage, Organization, BreadcrumbList"
 ---
 
 # About King County Water Restoration
@@ -18,7 +18,7 @@ When water is spreading across your floor or pooling in your crawl space, search
 
 We believe homeowners deserve complete clarity about who they are calling:
 
-1. **We are a free referral service, not the restoration contractor.** We do not own trucks or perform physical work on your property. When you call **(425) 845-0327**, your call is routed to an independent, third-party water damage restoration company that has available coverage for your King County ZIP code.
+1. **We are a free referral service, not the restoration contractor.** We do not own trucks or perform physical work on your property. When you call **(425) 675-3040**, your call is routed to an independent, third-party water damage restoration company that has available coverage for your King County ZIP code.
 2. **Calling is 100% free for homeowners.** You are never charged a fee by us to use this website or to call our referral line. The participating restoration companies pay a marketing or referral fee to receive calls.
 3. **You are always in control.** Speaking with a restoration company on the phone does not obligate you to hire them. Before any work begins on your property, you review and agree to the scope of work, pricing, and authorization directly with the contractor you choose.
 
@@ -28,7 +28,7 @@ Many general home-service sites try to cover everything from kitchen remodeling 
 
 - **Snoqualmie Valley & Cascade Foothills** ([Duvall](/locations/duvall-wa), [Carnation](/locations/carnation-wa), [Fall City](/locations/fall-city-wa), [Snoqualmie](/locations/snoqualmie-wa), [North Bend](/locations/north-bend-wa)) face seasonal river flooding, high water tables, septic saturation, and east-wind pipe freezes.
 - **Southeast King County & the Plateau** ([Maple Valley](/locations/maple-valley-wa), [Enumclaw](/locations/enumclaw-wa), [Black Diamond](/locations/black-diamond-wa), [Ravensdale & Hobart](/locations/ravensdale-hobart-wa)) deal with windstorm power outages that shut down crawl space sump pumps, rural well-line freezes, and two-story plumbing leaks.
-- **Surrounding Eastside & South King County Communities** experience hillside daylight basement seepage, creek and river-valley groundwater, and residential supply-line bursts; callers anywhere in King County can call **(425) 845-0327** to check live provider availability.
+- **Surrounding Eastside & South King County Communities** experience hillside daylight basement seepage, creek and river-valley groundwater, and residential supply-line bursts; callers anywhere in King County can call **(425) 675-3040** to check live provider availability.
 
 ## What We Encourage Every Homeowner to Verify Before Hiring Any Contractor
 
@@ -40,4 +40,4 @@ Because you contract directly with the restoration company that visits your home
 
 ## Need Immediate Assistance?
 
-Call **(425) 845-0327** 24 hours a day, 7 days a week to be connected with a water damage restoration provider serving your King County neighborhood, or visit our [24/7 Contact & ZIP Code Coverage page](/contact).
+Call **(425) 675-3040** 24 hours a day, 7 days a week to be connected with a water damage restoration provider serving your King County neighborhood, or visit our [24/7 Contact & ZIP Code Coverage page](/contact).

@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Duvall, WA (98019) | 24/7"
 meta: "Water damage in Duvall, WA 98019? Call 24/7 to reach a local restoration company for water extraction, crawl space pumping, burst pipes and sewage cleanup."
 h1: "24/7 Water Damage Restoration in Duvall, WA (98019)"
 primary_keyword: "water damage restoration duvall wa"
-cta: "Badge: 'Serving ZIP 98019. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Duvall, WA 98019), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98019. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Duvall, WA 98019), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Duvall, WA (98019)
 
 Duvall sits on a hillside above the Snoqualmie Valley, and that location shapes the water damage homeowners here deal with. In town, the usual problems are burst pipes, appliance leaks, and crawl spaces that fill up during long rainy stretches. Down on the valley floor and along the river roads, flood season brings high groundwater, wet crawl spaces, and septic trouble.
 
-If you have water in your home, call **(425) 845-0327** any time. You'll be connected with a local restoration company that serves Duvall and the 98019 area.
+If you have water in your home, call **(425) 675-3040** any time. You'll be connected with a local restoration company that serves Duvall and the 98019 area.
 
 > **Free referral service.** Calls are connected to an independent local restoration company. We are not the contractor, and you're never obligated to hire anyone.
 

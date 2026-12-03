@@ -5,14 +5,14 @@ title: "Emergency Water Extraction in King County, WA | 24/7"
 meta: "Standing water from a burst pipe, appliance or storm? Call 24/7 to reach a local water extraction company in King County, WA and start drying fast."
 h1: "24/7 Emergency Water Extraction in King County, WA"
 primary_keyword: "emergency water extraction king county wa"
-cta: "Above the fold: 'Standing water right now? Call 24/7: (425) 845-0327' | Schema: Service, FAQPage, BreadcrumbList"
+cta: "Above the fold: 'Standing water right now? Call 24/7: (425) 675-3040' | Schema: Service, FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Emergency Water Extraction in King County, WA
 
 Standing water is the most urgent part of any water loss. Until it's removed, it keeps soaking into carpet pad, drywall, baseboards, cabinets, and subfloor. No amount of fans will dry a house that still has water on the floor.
 
-Call **(425) 845-0327** any time to be connected with a local restoration company that handles emergency water extraction across King County's suburbs.
+Call **(425) 675-3040** any time to be connected with a local restoration company that handles emergency water extraction across King County's suburbs.
 
 > **Free referral service.** We connect you with an independent local restoration company that serves your area. We are not the contractor.
 

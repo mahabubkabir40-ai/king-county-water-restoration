@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Fall City, WA (98024) | 24/7"
 meta: "Water damage in Fall City, WA 98024? Call 24/7 to reach a local restoration company for flood seepage, crawl space water, burst pipes and well-line leaks."
 h1: "24/7 Water Damage Restoration in Fall City, WA (98024)"
 primary_keyword: "water damage restoration fall city wa"
-cta: "Badge: 'Serving ZIP 98024. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Fall City, WA 98024), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98024. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Fall City, WA 98024), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Fall City, WA (98024)
 
 Fall City sits where the Raging River runs into the Snoqualmie, at the junction of SR-202 and SR-203. It's a small, unincorporated community with older homes near the river and acreage up on the hills toward Lake Alice, Mitchell Hill, and Preston. That mix of riverside lots, rural wells, and septic systems means water damage here is often more complicated than a simple leak.
 
-Call **(425) 845-0327** 24/7 to be connected with a local restoration company that serves Fall City and the 98024 area.
+Call **(425) 675-3040** 24/7 to be connected with a local restoration company that serves Fall City and the 98024 area.
 
 > **Free referral service.** Calls are connected to an independent local restoration company. We are not the contractor.
 

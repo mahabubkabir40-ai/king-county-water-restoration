@@ -5,16 +5,16 @@ title: "Water Damage Restoration King County, WA | 24/7 Help"
 meta: "Water in your home? Call 24/7 to reach a local water damage restoration company serving King County suburbs: extraction, drying, crawl spaces, sewage."
 h1: "24/7 Water Damage Restoration Help in King County, WA"
 primary_keyword: "water damage restoration king county wa"
-cta: "Sticky mobile call bar: 'Water emergency? Call 24/7: (425) 845-0327' + ZIP checker that confirms coverage only (no arrival-time promises) | Schema: WebSite, Organization, Service (referral), FAQPage"
+cta: "Sticky mobile call bar: 'Water emergency? Call 24/7: (425) 675-3040' + ZIP checker that confirms coverage only (no arrival-time promises) | Schema: WebSite, Organization, Service (referral), FAQPage"
 ---
 
 # 24/7 Water Damage Restoration Help in King County, WA
 
 A pipe lets go at 2 a.m. A week of rain leaves standing water in the crawl space. Sewage comes up through a basement floor drain. Water damage never shows up at a convenient time, and every hour it sits makes the repair bigger.
 
-One call to **(425) 845-0327** connects you with a local water damage restoration company that serves King County's suburbs and foothill towns, from Duvall, Carnation and North Bend to Maple Valley, Enumclaw, Renton, Kent and Bellevue.
+One call to **(425) 675-3040** connects you with a local water damage restoration company that serves King County's suburbs and foothill towns, from Duvall, Carnation and North Bend to Maple Valley, Enumclaw, Renton, Kent and Bellevue.
 
-> **Call (425) 845-0327, 24/7.** This is a free referral service. Your call is connected to an independent local restoration company that serves your area. We are not the contractor, and you're never obligated to hire anyone.
+> **Call (425) 675-3040, 24/7.** This is a free referral service. Your call is connected to an independent local restoration company that serves your area. We are not the contractor, and you're never obligated to hire anyone.
 
 ## What to Do in the First 30 Minutes
 
@@ -59,11 +59,11 @@ Moisture meters and thermal imaging to find hidden water before it turns into a 
 
 **Southeast King County:** [Maple Valley](/locations/maple-valley-wa) · [Enumclaw](/locations/enumclaw-wa) · [Black Diamond](/locations/black-diamond-wa) · [Ravensdale & Hobart](/locations/ravensdale-hobart-wa)
 
-**Surrounding King County Communities:** Call **(425) 845-0327** to check live availability for surrounding Eastside and South King County ZIP codes.
+**Surrounding King County Communities:** Call **(425) 675-3040** to check live availability for surrounding Eastside and South King County ZIP codes.
 
 ## How the Call Works
 
-1. **You call (425) 845-0327**, day or night.
+1. **You call (425) 675-3040**, day or night.
 2. **You answer a few quick questions:** your ZIP code, where the water is coming from, how long it's been there, roughly how many rooms are wet, and whether it's clean water or sewage.
 3. **You're connected with a restoration company** that serves your area.
 4. **The company explains next steps:** when they can come out, what the inspection involves, and how billing and insurance work. You decide whether to hire them.

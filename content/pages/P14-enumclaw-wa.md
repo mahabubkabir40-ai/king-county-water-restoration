@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Enumclaw, WA (98022) | 24/7"
 meta: "Water damage in Enumclaw, WA 98022? Call 24/7 to reach a local restoration company for windstorm sump pump floods, frozen burst pipes and crawl space drying."
 h1: "24/7 Water Damage Restoration in Enumclaw, WA (98022)"
 primary_keyword: "water damage restoration enumclaw wa"
-cta: "Badge: 'Serving ZIP 98022. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Enumclaw, WA 98022), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98022. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Enumclaw, WA 98022), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Enumclaw, WA (98022)
 
 Anyone who has lived on the Enumclaw Plateau through a winter knows the east winds. Gales roaring out of the White River and Greenwater valleys topple trees, knock out power for hours or days, and drive sub-freezing air straight through foundation vents. Between power outages that shut down sump pumps and hard freezes that split pipes, Enumclaw homeowners face some of the toughest winter water damage conditions in South King County.
 
-Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company that serves Enumclaw and the entire `98022` plateau.
+Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company that serves Enumclaw and the entire `98022` plateau.
 
 > **Free referral service.** Your call is connected to an independent local restoration company serving your area. We are not the contractor.
 

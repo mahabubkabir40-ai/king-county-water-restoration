@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Carnation, WA (98014) | 24/7"
 meta: "Water damage in Carnation, WA 98014? Call 24/7 to reach a local restoration company for flood seepage, crawl space pumping, septic backups and burst pipes."
 h1: "24/7 Water Damage Restoration in Carnation, WA (98014)"
 primary_keyword: "water damage restoration carnation wa"
-cta: "Badge: 'Serving ZIP 98014. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Carnation, WA 98014), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98014. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Carnation, WA 98014), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Carnation, WA (98014)
 
 Carnation is built where the Tolt River meets the Snoqualmie, and few towns in King County live this close to water. Farms, riverside homes, and the neighborhoods along Tolt Avenue all feel it when winter storms push both rivers up at once. Add the rural homes on wells and septic systems around Lake Marcel, Stillwater, and the hills above the valley, and water damage here takes many forms.
 
-Call **(425) 845-0327** 24/7 to be connected with a local restoration company that serves Carnation and the 98014 area.
+Call **(425) 675-3040** 24/7 to be connected with a local restoration company that serves Carnation and the 98014 area.
 
 > **Free referral service.** Calls are connected to an independent local restoration company. We are not the contractor.
 

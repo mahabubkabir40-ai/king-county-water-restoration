@@ -5,14 +5,14 @@ title: "Sewage Backup Cleanup in King County, WA | 24/7 Help"
 meta: "Sewage backup from a toilet, floor drain or septic system? Call 24/7 to reach a local company for safe Category 3 cleanup and disinfection in King County."
 h1: "24/7 Sewage Backup & Black Water Cleanup in King County, WA"
 primary_keyword: "sewage backup cleanup king county wa"
-cta: "CTA: 'Sewage in your home? Keep everyone out and call 24/7: (425) 845-0327' | Schema: Service, FAQPage, BreadcrumbList"
+cta: "CTA: 'Sewage in your home? Keep everyone out and call 24/7: (425) 675-3040' | Schema: Service, FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Sewage Backup & Black Water Cleanup in King County, WA
 
 A sewage backup is a health hazard, not just a mess. Water from toilets, floor drains, sewer lines, and septic systems carries bacteria and viruses that can make people sick. The restoration industry classifies it as **Category 3 "black water"**, the most contaminated type of water damage.
 
-Call **(425) 845-0327** 24/7 to be connected with a local restoration company that handles sewage cleanup.
+Call **(425) 675-3040** 24/7 to be connected with a local restoration company that handles sewage cleanup.
 
 > **Free referral service.** Your call is connected to an independent local restoration company that serves your area. We are not the contractor.
 

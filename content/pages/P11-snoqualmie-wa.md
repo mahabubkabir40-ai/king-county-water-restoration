@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Snoqualmie, WA (98065, 98068) | 24/7"
 meta: "Water damage in Snoqualmie, Snoqualmie Ridge or Snoqualmie Pass (98065, 98068)? Call 24/7 to reach a local restoration company for extraction and drying."
 h1: "24/7 Water Damage Restoration in Snoqualmie & Snoqualmie Ridge, WA (98065, 98068)"
 primary_keyword: "water damage restoration snoqualmie wa"
-cta: "Badge: 'Serving ZIPs 98065 & 98068. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Snoqualmie, WA 98065 & 98068), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIPs 98065 & 98068. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Snoqualmie, WA 98065 & 98068), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Snoqualmie & Snoqualmie Ridge, WA (98065, 98068)
 
 Snoqualmie is really two different places when it comes to water damage. Up on **Snoqualmie Ridge**, most calls come from modern two-story homes dealing with upstairs laundry overflows, burst supply lines in exterior walls, or leaking water heaters soaking hardwood floors. Down in **historic downtown Snoqualmie and Meadowbrook**, the Snoqualmie River and Kimball Creek sit right next door, and winter storms bring high groundwater, flooded crawl spaces, and basement seepage. Further east at **Snoqualmie Pass (98068)**, deep mountain freezes split pipes in cabins and vacation homes every winter.
 
-Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company serving Snoqualmie, Snoqualmie Ridge, and Snoqualmie Pass.
+Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company serving Snoqualmie, Snoqualmie Ridge, and Snoqualmie Pass.
 
 > **Free referral service.** Calls are connected to an independent local restoration company serving your area. We are not the contractor, and there is no obligation to hire.
 

@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Ravensdale & Hobart, WA | 24/7"
 meta: "Water damage in Ravensdale (98051) or Hobart, WA (98025)? Call 24/7 to reach a local restoration company for crawl spaces, frozen pipes and septic backups."
 h1: "24/7 Water Damage Restoration in Ravensdale (98051) & Hobart, WA (98025)"
 primary_keyword: "water damage restoration ravensdale wa"
-cta: "Badge: 'Serving ZIPs 98051 & 98025. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Ravensdale 98051 & Hobart 98025), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIPs 98051 & 98025. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Ravensdale 98051 & Hobart 98025), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Ravensdale (98051) & Hobart, WA (98025)
 
 In the wooded foothills of **Ravensdale (`98051`)** and **Hobart (`98025`)**, most homes sit on acreage under heavy timber along the Issaquah-Hobart Road, SR-18, and Retreat-Kanaskat corridors. Living out here means private wells, septic systems, long driveways, and frequent winter power outages when windstorms bring branches down across power lines. When water damage happens in 98051 or 98025, it's often a flooded crawl space, a frozen well line or pipe, or a backed-up septic system during a week of heavy rain.
 
-Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company serving Ravensdale (`98051`) and Hobart (`98025`).
+Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company serving Ravensdale (`98051`) and Hobart (`98025`).
 
 > **Free referral service.** Your call is connected to an independent local restoration company serving your area. We are not the contractor.
 

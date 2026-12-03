@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Maple Valley, WA (98038) | 24/7"
 meta: "Water damage in Maple Valley, WA 98038? Call 24/7 to reach a local restoration company for burst pipes, flooded crawl spaces, sump pumps and drying."
 h1: "24/7 Water Damage Restoration in Maple Valley, WA (98038)"
 primary_keyword: "water damage restoration maple valley wa"
-cta: "Badge: 'Serving ZIP 98038. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Maple Valley, WA 98038), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98038. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Maple Valley, WA 98038), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Maple Valley, WA (98038)
 
 Maple Valley has grown from lakeside cabins around Lake Wilderness and Pipe Lake into a busy community of family neighborhoods stretching from Four Corners to the Cedar River corridor. Whether your home is a newer two-story near Tahoma High School or an older property tucked under the firs along SR-169, water damage here usually comes from one of two places: plumbing and appliance failures upstairs, or storm runoff and sump pump failures under the house.
 
-Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company serving Maple Valley and all of ZIP `98038`.
+Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company serving Maple Valley and all of ZIP `98038`.
 
 > **Free referral service.** Your call is connected to an independent local restoration company serving your area. We are not the contractor.
 
@@ -54,7 +54,7 @@ All of Maple Valley (`98038`), including Four Corners, Lake Wilderness, Cherokee
 ## Frequently Asked Questions
 
 **Water leaked from an upstairs bathroom through my kitchen ceiling. What should I do right now?**
-Shut off the water supply to that fixture (or the main valve), switch off the breaker for the kitchen ceiling lights, move items out from under the drip, and stay clear if the drywall is sagging. Call **(425) 845-0327** to connect with a crew that can extract the water and safely open and dry the ceiling cavity.
+Shut off the water supply to that fixture (or the main valve), switch off the breaker for the kitchen ceiling lights, move items out from under the drip, and stay clear if the drywall is sagging. Call **(425) 675-3040** to connect with a crew that can extract the water and safely open and dry the ceiling cavity.
 
 **Will my homeowners insurance pay for water damage from a leaking water heater?**
 If a water heater bursts or fails suddenly, standard homeowners policies usually cover the resulting water damage to floors and walls (though not the replacement of the tank itself). Slow, long-term seepage may be treated differently. See our [insurance claims guide](/insurance-claims).

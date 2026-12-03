@@ -5,14 +5,14 @@ title: "Burst & Frozen Pipe Water Cleanup in King County, WA | 24/7"
 meta: "Burst pipe, frozen plumbing or a leaking water heater? Call 24/7 to reach a local company for water extraction and drying of ceilings, walls and floors."
 h1: "Burst Pipe, Frozen Pipe & Water Heater Leak Cleanup in King County, WA"
 primary_keyword: "burst pipe water damage cleanup king county wa"
-cta: "CTA: 'Pipe burst? Shut off the main, then call 24/7: (425) 845-0327' | Schema: Service, FAQPage, BreadcrumbList"
+cta: "CTA: 'Pipe burst? Shut off the main, then call 24/7: (425) 675-3040' | Schema: Service, FAQPage, BreadcrumbList"
 ---
 
 # Burst Pipe, Frozen Pipe & Water Heater Leak Cleanup in King County, WA
 
 A burst pipe can release a lot of water fast. A broken supply line under full pressure can flood a room in minutes. The faster the water is shut off and pulled out, the more of your ceilings, walls, and floors can be saved.
 
-Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company.
+Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company.
 
 > **Free referral service.** Your call is connected to an independent local restoration company that serves your area. We are not the contractor.
 

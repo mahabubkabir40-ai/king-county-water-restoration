@@ -2,9 +2,9 @@ export const SITE_CONFIG = {
   brandName: "King County Water Restoration",
   domain: "https://kingcountywaterrestoration.com",
   hostname: "kingcountywaterrestoration.com",
-  phoneDisplay: "(425) 845-0327",
-  phoneHref: "tel:+14258450327",
-  phoneE164: "+14258450327",
+  phoneDisplay: "(425) 675-3040",
+  phoneHref: "tel:+14256753040",
+  phoneE164: "+14256753040",
   /**
    * Controls whether `/locations/[slug]` routes are built and linked:
    * 1 = Wave 1 launch (9 fast-rank foothill & valley cities; 19 total pages)

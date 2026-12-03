@@ -5,14 +5,14 @@ title: "Structural Drying & Dehumidification in King County, WA"
 meta: "Wet subfloors, walls or hardwood? Call 24/7 to reach a local company for commercial dehumidifiers, air movers and daily moisture readings in King County."
 h1: "Structural Drying & Dehumidification in King County, WA"
 primary_keyword: "structural drying and dehumidification king county wa"
-cta: "CTA: 'Floors or walls still wet? Call for professional drying: (425) 845-0327' | Schema: Service, FAQPage, BreadcrumbList"
+cta: "CTA: 'Floors or walls still wet? Call for professional drying: (425) 675-3040' | Schema: Service, FAQPage, BreadcrumbList"
 ---
 
 # Structural Drying & Dehumidification in King County, WA
 
 Once the standing water is gone, the real work begins. Water soaks deep into subfloors, framing, drywall, and hardwood, and it stays there long after the surface feels dry. Structural drying removes that hidden moisture before it causes mold, warping, or rot.
 
-Call **(425) 845-0327** to be connected with a local restoration company that does professional drying.
+Call **(425) 675-3040** to be connected with a local restoration company that does professional drying.
 
 > **Free referral service.** Your call is connected to an independent local restoration company that serves your area. We are not the contractor.
 

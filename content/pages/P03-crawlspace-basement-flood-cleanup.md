@@ -5,14 +5,14 @@ title: "Crawl Space & Basement Flood Cleanup in King County, WA"
 meta: "Water in your crawl space or basement? Call 24/7 to reach a local company for pumping, insulation removal, vapor barrier replacement and drying in King County."
 h1: "Crawl Space Water Removal & Basement Flood Cleanup in King County, WA"
 primary_keyword: "crawl space water removal king county wa"
-cta: "CTA: 'Sump pump failed or water under the house? Call 24/7: (425) 845-0327' | Schema: Service, FAQPage, BreadcrumbList"
+cta: "CTA: 'Sump pump failed or water under the house? Call 24/7: (425) 675-3040' | Schema: Service, FAQPage, BreadcrumbList"
 ---
 
 # Crawl Space Water Removal & Basement Flood Cleanup in King County, WA
 
 In the Puget Sound region, the crawl space is where a lot of water damage starts, and where it goes unnoticed the longest. Many King County homes are built over crawl spaces, and many on hillsides have daylight basements. After weeks of rain, a power outage, or a broken pipe under the house, water collects where nobody looks.
 
-Call **(425) 845-0327** 24/7 to be connected with a local restoration company that pumps out crawl spaces and dries flooded basements.
+Call **(425) 675-3040** 24/7 to be connected with a local restoration company that pumps out crawl spaces and dries flooded basements.
 
 > **Free referral service.** Your call goes to an independent local restoration company that serves your area. We are not the contractor.
 

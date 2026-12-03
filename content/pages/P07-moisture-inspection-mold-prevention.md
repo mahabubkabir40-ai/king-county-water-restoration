@@ -5,14 +5,14 @@ title: "Moisture Inspection & Mold Prevention in King County, WA"
 meta: "Musty smell or a leak you can't see? Call to reach a local company for moisture meters, thermal imaging and post-leak mold prevention in King County, WA."
 h1: "Moisture Inspection & Post-Leak Mold Prevention in King County, WA"
 primary_keyword: "water leak moisture inspection king county wa"
-cta: "CTA: 'Smell something musty after a leak? Call (425) 845-0327' | Schema: Service, FAQPage, BreadcrumbList"
+cta: "CTA: 'Smell something musty after a leak? Call (425) 675-3040' | Schema: Service, FAQPage, BreadcrumbList"
 ---
 
 # Moisture Inspection & Post-Leak Mold Prevention in King County, WA
 
 After a leak, the water you can see is only part of the story. Water travels inside walls, under floors, and into crawl spaces. If that hidden moisture isn't found and dried, mold can follow. The EPA recommends drying water-damaged materials within **24 to 48 hours** to help prevent mold growth.
 
-Call **(425) 845-0327** to be connected with a local restoration company that can check for hidden moisture.
+Call **(425) 675-3040** to be connected with a local restoration company that can check for hidden moisture.
 
 > **Free referral service.** Your call is connected to an independent local restoration company that serves your area. We are not the contractor.
 

@@ -5,7 +5,7 @@ title: "Homeowners Insurance & Water Damage Claims in King County, WA"
 meta: "How homeowners insurance works for water damage in King County, WA: what's typically covered, what isn't, and how to document burst pipes, leaks and drying."
 h1: "Homeowners Insurance & Water Damage Claims in King County, WA"
 primary_keyword: "homeowners insurance water damage claim king county wa"
-cta: "CTA: 'Need water mitigation now? Call 24/7: (425) 845-0327' | Schema: WebPage, FAQPage, BreadcrumbList"
+cta: "CTA: 'Need water mitigation now? Call 24/7: (425) 675-3040' | Schema: WebPage, FAQPage, BreadcrumbList"
 ---
 
 # Homeowners Insurance & Water Damage Claims in King County, WA
@@ -14,7 +14,7 @@ When water is spreading across your floor, one of the first questions is almost 
 
 While every policy is a specific contract between you and your insurance carrier—and only your insurer or licensed adjuster can make a coverage decision—understanding how standard Washington homeowners policies treat water damage helps you avoid common mistakes in the first 24 hours.
 
-If you have active water damage right now, call **(425) 845-0327** 24/7 to be connected with a local restoration company serving King County.
+If you have active water damage right now, call **(425) 675-3040** 24/7 to be connected with a local restoration company serving King County.
 
 > **Free referral service.** We connect you with an independent local restoration company serving your area. We are not an insurance company, public adjuster, or restoration contractor, and nothing on this page is legal or insurance advice.
 
@@ -52,7 +52,7 @@ Always read your own policy declarations and exclusions, as coverage varies by c
 4. **Ask the restoration company for full drying documentation.** Reputable restoration companies record initial moisture mappings, thermal images, equipment counts, and daily moisture meter readings, and many prepare estimates in industry-standard software (such as Xactimate) that insurance adjusters use.
 5. **Read any work authorization before signing.** Make sure you understand the scope of emergency mitigation, how the company bills your insurer, and what your deductible or out-of-pocket responsibility is if a claim is not covered.
 
-## 4. Questions to Have Ready When You Call (425) 845-0327
+## 4. Questions to Have Ready When You Call (425) 675-3040
 
 When you call to be connected with a local restoration company, having these details handy helps get the right crew dispatched quickly:
 
