@@ -5,14 +5,14 @@ title: "Water Damage Restoration in North Bend, WA (98045) | 24/7"
 meta: "Water damage in North Bend, WA 98045? Call 24/7 to reach a local restoration company for frozen burst pipes, crawl space flooding and water extraction."
 h1: "24/7 Water Damage Restoration in North Bend, WA (98045)"
 primary_keyword: "water damage restoration north bend wa"
-cta: "Badge: 'Serving ZIP 98045. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: North Bend, WA 98045), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98045. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: North Bend, WA 98045), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in North Bend, WA (98045)
 
 North Bend sits right at the base of Mount Si where the South Fork, Middle Fork, and North Fork of the Snoqualmie River come out of the Cascades. It gets over 60 inches of rain a year—nearly double Seattle's total—and in winter, howling east winds funnel through the pass and drop temperatures well below freezing. Between heavy mountain runoff and hard freezes, North Bend homes see more weather-driven water damage than almost anywhere else in King County.
 
-Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company serving North Bend (`98045`) and the surrounding foothill communities.
+Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company serving North Bend (`98045`) and the surrounding foothill communities.
 
 > **Free referral service.** Your call is connected to an independent local restoration company serving your area. We are not the contractor.
 

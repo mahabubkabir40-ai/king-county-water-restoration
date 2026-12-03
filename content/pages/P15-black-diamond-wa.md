@@ -5,14 +5,14 @@ title: "Water Damage Restoration in Black Diamond, WA (98010) | 24/7"
 meta: "Water damage in Black Diamond, Ten Trails or Lake Sawyer (98010)? Call 24/7 to reach a local restoration company for extraction, drying and crawl spaces."
 h1: "24/7 Water Damage Restoration in Black Diamond & Lake Sawyer, WA (98010)"
 primary_keyword: "water damage restoration black diamond wa"
-cta: "Badge: 'Serving ZIP 98010. Call 24/7: (425) 675-3040' | Schema: Service (areaServed: Black Diamond, WA 98010), FAQPage, BreadcrumbList"
+cta: "Badge: 'Serving ZIP 98010. Call 24/7: (425) 845-0327' | Schema: Service (areaServed: Black Diamond, WA 98010), FAQPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Restoration in Black Diamond & Lake Sawyer, WA (98010)
 
 Black Diamond blends three very different kinds of homes in one ZIP code (`98010`): brand-new two-story houses in the **Ten Trails** master-planned community, waterfront and hillside properties around **Lake Sawyer**, and historic coal-town homes near Roberts Drive and SR-169. Each has its own water damage weak spots, from upstairs laundry overflows and failed PEX fittings in newer builds to flooded crawl spaces and frozen pipes in older foothill homes.
 
-Call **(425) 675-3040** 24/7 to be connected with a local water damage restoration company serving Black Diamond, Ten Trails, and Lake Sawyer (`98010`).
+Call **(425) 845-0327** 24/7 to be connected with a local water damage restoration company serving Black Diamond, Ten Trails, and Lake Sawyer (`98010`).
 
 > **Free referral service.** Your call is connected to an independent local restoration company serving your area. We are not the contractor.
 

@@ -34,7 +34,7 @@ export function renderInlineMarkdown(
   darkSurface = false
 ): React.ReactNode[] {
   const tokenRegex =
-    /(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\(425\)\s*675-3040)/g;
+    /(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\(425\)\s*845-0327)/g;
   const parts: React.ReactNode[] = [];
   let lastIndex = 0;
   let match: RegExpExecArray | null;
@@ -80,7 +80,7 @@ export function renderInlineMarkdown(
       }
     } else if (token.startsWith("**")) {
       const inner = token.slice(2, -2);
-      if (/^\(425\)\s*675-3040$/.test(inner.trim())) {
+      if (/^\(425\)\s*845-0327$/.test(inner.trim())) {
         parts.push(
           <a
             key={keyIdx++}

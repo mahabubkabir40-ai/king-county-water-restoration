@@ -24,7 +24,7 @@ export default function ContactPage() {
   return (
     <PageContentRenderer
       page={page}
-      eyebrow="24/7 King County Referral Line • (425) 675-3040"
+      eyebrow="24/7 King County Referral Line • (425) 845-0327"
       breadcrumbs={[
         { name: "Home", href: "/" },
         { name: "Contact", href: "/contact" },

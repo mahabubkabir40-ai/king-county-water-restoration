@@ -24,7 +24,7 @@ export default function HomePage() {
   return (
     <PageContentRenderer
       page={page}
-      eyebrow="24/7 King County Water Referral • (425) 675-3040"
+      eyebrow="24/7 King County Water Referral • (425) 845-0327"
       breadcrumbs={[{ name: "Home", href: "/" }]}
       schemaType="WebSite"
       heroAside={<ZipCoverageChecker variant="dark" id="zip-checker" />}

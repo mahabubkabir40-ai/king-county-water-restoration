@@ -5,14 +5,14 @@ title: "Contact 24/7 Water Damage Referral Line | King County, WA"
 meta: "Have standing water, a flooded crawl space or a burst pipe in King County, WA? Check your ZIP code and call our 24/7 referral line to reach a local crew."
 h1: "24/7 Water Damage Referral Line & King County ZIP Coverage"
 primary_keyword: "24/7 emergency water damage dispatch king county wa"
-cta: "Interactive ZIP Code Coverage Checker + Direct Tap-to-Call Button '(425) 675-3040' | Schema: ContactPage, BreadcrumbList"
+cta: "Interactive ZIP Code Coverage Checker + Direct Tap-to-Call Button '(425) 845-0327' | Schema: ContactPage, BreadcrumbList"
 ---
 
 # 24/7 Water Damage Referral Line & King County ZIP Coverage
 
 When water is actively leaking or standing in your home, waiting on an email contact form costs valuable time. Calling connects you right away with an independent local water damage restoration company that serves your King County ZIP code.
 
-## Call 24/7: (425) 675-3040
+## Call 24/7: (425) 845-0327
 
 - **Hours:** 24 hours a day, 7 days a week (including nights, weekends, and holidays)
 - **Cost to Call:** Free referral service for homeowners
@@ -35,7 +35,7 @@ We connect homeowners across our primary King County foothill and river-valley s
 
 - **Snoqualmie Valley & Foothills:** [Duvall (`98019`)](/locations/duvall-wa) · [Carnation (`98014`)](/locations/carnation-wa) · [Fall City (`98024`)](/locations/fall-city-wa) · [Snoqualmie & Snoqualmie Pass (`98065`, `98068`)](/locations/snoqualmie-wa) · [North Bend (`98045`, `98224`, `98288`)](/locations/north-bend-wa)
 - **Southeast King County:** [Maple Valley (`98038`)](/locations/maple-valley-wa) · [Enumclaw (`98022`)](/locations/enumclaw-wa) · [Black Diamond (`98010`)](/locations/black-diamond-wa) · [Ravensdale & Hobart (`98051`, `98025`)](/locations/ravensdale-hobart-wa)
-- **Additional King County ZIPs:** Call **(425) 675-3040** 24/7 to check provider coverage in surrounding Eastside and South King County neighborhoods.
+- **Additional King County ZIPs:** Call **(425) 845-0327** 24/7 to check provider coverage in surrounding Eastside and South King County neighborhoods.
 
 ## Safety First
 

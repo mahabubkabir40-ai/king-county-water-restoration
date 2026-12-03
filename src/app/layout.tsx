@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "Water in your home? Call (425) 675-3040 24/7 to reach a local water damage restoration company serving King County suburbs: extraction, drying, crawl spaces, sewage.",
+    "Water in your home? Call (425) 845-0327 24/7 to reach a local water damage restoration company serving King County suburbs: extraction, drying, crawl spaces, sewage.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
