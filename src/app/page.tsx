@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { CheckCircle2, Clock, Droplets, ShieldCheck } from "lucide-react";
 import { PageContentRenderer } from "@/components/PageContentRenderer";
-import { ZipCoverageChecker } from "@/components/ZipCoverageChecker";
 import { getPageByFileName } from "@/lib/content";
 import { SITE_CONFIG } from "@/lib/site-config";
 
@@ -27,7 +26,6 @@ export default function HomePage() {
       eyebrow="24/7 King County Water Referral • (425) 675-3040"
       breadcrumbs={[{ name: "Home", href: "/" }]}
       schemaType="WebSite"
-      heroAside={<ZipCoverageChecker variant="dark" id="zip-checker" />}
       afterIntroSlot={
         <div className="bg-white border-b border-[#DCE2DF]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
