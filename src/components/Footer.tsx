@@ -24,6 +24,10 @@ const CORRIDORS: Array<{
     name: "Eastside & North King County",
     items: LOCATIONS.filter((l) => l.corridor === "Eastside & North King County"),
   },
+  {
+    name: "South King County",
+    items: LOCATIONS.filter((l) => l.corridor === "South King County"),
+  },
 ];
 
 export function Footer() {

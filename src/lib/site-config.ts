@@ -98,7 +98,8 @@ export interface LocationItem {
   corridor:
     | "Snoqualmie Valley & Foothills"
     | "Southeast King County"
-    | "Eastside & North King County";
+    | "Eastside & North King County"
+    | "South King County";
   zips: string[];
   wave: 1 | 2;
 }
@@ -242,6 +243,66 @@ export const LOCATIONS: LocationItem[] = [
     displayName: "Kenmore, WA",
     corridor: "Eastside & North King County",
     zips: ["98028"],
+    wave: 2,
+  },
+  {
+    pageId: "P22",
+    slug: "redmond-wa",
+    fileName: "P22-redmond-wa.md",
+    cityName: "Redmond",
+    displayName: "Redmond & Redmond Ridge, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98052", "98053", "98073"],
+    wave: 2,
+  },
+  {
+    pageId: "P23",
+    slug: "kirkland-wa",
+    fileName: "P23-kirkland-wa.md",
+    cityName: "Kirkland",
+    displayName: "Kirkland, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98033", "98034", "98083"],
+    wave: 2,
+  },
+  {
+    pageId: "P24",
+    slug: "bellevue-mercer-island-wa",
+    fileName: "P24-bellevue-mercer-island-wa.md",
+    cityName: "Bellevue & Mercer Island",
+    displayName: "Bellevue & Mercer Island, WA",
+    corridor: "Eastside & North King County",
+    zips: ["98004", "98005", "98006", "98007", "98008", "98039", "98040"],
+    wave: 2,
+  },
+  {
+    pageId: "P25",
+    slug: "renton-wa",
+    fileName: "P25-renton-wa.md",
+    cityName: "Renton",
+    displayName: "Renton & Fairwood, WA",
+    corridor: "South King County",
+    zips: ["98055", "98056", "98057", "98058", "98059"],
+    wave: 2,
+  },
+  {
+    pageId: "P26",
+    slug: "kent-wa",
+    fileName: "P26-kent-wa.md",
+    cityName: "Kent & Covington",
+    displayName: "Kent & Covington, WA",
+    corridor: "South King County",
+    zips: ["98030", "98031", "98032", "98042"],
+    wave: 2,
+  },
+  {
+    pageId: "P27",
+    slug: "auburn-federal-way-wa",
+    fileName: "P27-auburn-federal-way-wa.md",
+    cityName: "Auburn & Federal Way",
+    displayName: "Auburn & Federal Way, WA",
+    corridor: "South King County",
+    zips: ["98001", "98002", "98092", "98047", "98003", "98023"],
     wave: 2,
   },
 ];
@@ -752,6 +813,126 @@ export const PAGE_IMAGES: Record<
       alt: "Moisture inspection verifying dry walls in a Kenmore, WA home",
       caption:
         "Daily moisture meter readings confirm framing and subfloors return to safe dry standards before repairs.",
+    },
+  ],
+  P22: [
+    {
+      src: "/images/lgr-dehumidifier-hardwood.jpg",
+      alt: "Commercial LGR dehumidifier drying hardwood floors after a leak in Redmond, WA 98052",
+      caption:
+        "Fast floor mat extraction helps protect hardwood flooring after appliance or plumbing leaks in Redmond and Redmond Ridge (98052, 98053).",
+    },
+    {
+      src: "/images/daylight-basement-drying.jpg",
+      alt: "Air movers drying a lower-level room after winter runoff in Redmond, WA",
+      caption:
+        "Bear Creek and Sammamish Valley rainfall can saturate lower-level foundations across Redmond and Union Hill.",
+    },
+    {
+      src: "/images/thermal-moisture-meter.jpg",
+      alt: "Thermal moisture inspection behind drywall in a Redmond, WA home",
+      caption:
+        "Infrared moisture scans locate hidden dampness behind walls and ceilings before mold begins to grow.",
+    },
+  ],
+  P23: [
+    {
+      src: "/images/daylight-basement-drying.jpg",
+      alt: "Drying a flooded daylight basement near Lake Washington in Kirkland, WA 98033",
+      caption:
+        "Sloped lots in Kirkland, Juanita, and Finn Hill (98033, 98034) frequently experience daylight basement seepage during winter storms.",
+    },
+    {
+      src: "/images/water-extraction-wand.jpg",
+      alt: "Emergency water extraction crew removing standing water in a Kirkland, WA residence",
+      caption:
+        "High-volume extraction pulls standing water from carpet and subfloors quickly to minimize structural swelling.",
+    },
+    {
+      src: "/images/lgr-dehumidifier-hardwood.jpg",
+      alt: "LGR dehumidifier and floor drying equipment protecting hardwood in Kirkland, WA",
+      caption:
+        "Controlled dehumidification brings indoor humidity down even during damp Lake Washington winter weather.",
+    },
+  ],
+  P24: [
+    {
+      src: "/images/lgr-dehumidifier-hardwood.jpg",
+      alt: "Hardwood floor drying setup in a Bellevue or Mercer Island, WA home",
+      caption:
+        "Targeted floor drying and LGR dehumidifiers protect custom hardwood and multi-story finishes in Bellevue, Medina, and Mercer Island.",
+    },
+    {
+      src: "/images/thermal-moisture-meter.jpg",
+      alt: "Non-invasive moisture inspection in a Bellevue, WA 98004 residence",
+      caption:
+        "Thermal imaging and daily moisture logs map hidden water inside walls, ceilings, and cabinetry.",
+    },
+    {
+      src: "/images/insurance-moisture-documentation.jpg",
+      alt: "Restoration technician logging structural drying readings for a Bellevue insurance claim",
+      caption:
+        "Thorough moisture documentation supports clear communication with your homeowners insurance adjuster.",
+    },
+  ],
+  P25: [
+    {
+      src: "/images/water-extraction-wand.jpg",
+      alt: "Emergency water extraction in a Renton or Fairwood, WA 98058 home",
+      caption:
+        "Rapid extraction stops Cedar River and hillside runoff from soaking baseboards and drywall in Renton and Fairwood.",
+    },
+    {
+      src: "/images/crawlspace-submersible-pump.jpg",
+      alt: "Submersible pump clearing crawl space water in Renton Highlands, WA 98059",
+      caption:
+        "Pumping out wet crawl spaces and removing soaked insulation helps protect subfloors from rot and odors.",
+    },
+    {
+      src: "/images/sewage-containment-ppe.jpg",
+      alt: "Category 3 containment and disinfection for a floor drain backup in Renton, WA",
+      caption:
+        "Sewer and floor drain backups require safe containment, extraction, and antimicrobial disinfection.",
+    },
+  ],
+  P26: [
+    {
+      src: "/images/crawlspace-submersible-pump.jpg",
+      alt: "Crawl space flood pumping in Kent and Covington, WA 98031 and 98042",
+      caption:
+        "Green River valley water tables and winter rain make sump and crawl space pumping essential in Kent and Covington.",
+    },
+    {
+      src: "/images/burst-frozen-pipe-leak.jpg",
+      alt: "Burst pipe water damage cleanup in a Kent, WA home",
+      caption:
+        "Supply-line breaks and cold-snap pipe splits need fast water shutoff, extraction, and wall cavity drying.",
+    },
+    {
+      src: "/images/daylight-basement-drying.jpg",
+      alt: "Structural drying air movers running in a Kent, WA lower level",
+      caption:
+        "Commercial air movers and dehumidifiers dry framing and subfloors completely within days.",
+    },
+  ],
+  P27: [
+    {
+      src: "/images/water-extraction-wand.jpg",
+      alt: "Emergency flood water extraction in an Auburn or Federal Way, WA home",
+      caption:
+        "High-capacity extraction removes standing water quickly across Auburn, Lea Hill, Pacific, and Federal Way.",
+    },
+    {
+      src: "/images/crawlspace-submersible-pump.jpg",
+      alt: "Submersible pump draining groundwater in an Auburn, WA 98002 crawl space",
+      caption:
+        "Valley-floor groundwater along the White and Green rivers can fill crawl spaces rapidly during winter storms.",
+    },
+    {
+      src: "/images/pnw-valley-rain-home.jpg",
+      alt: "Winter rainstorm over residential homes in Auburn and Federal Way, WA",
+      caption:
+        "24/7 local response helps homeowners start water mitigation promptly before secondary mold develops.",
     },
   ],
   P28: [
